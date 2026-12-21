@@ -1,6 +1,6 @@
 {
-  "name": "mirai — AI 美學諮詢",
-  "short_name": "mirai",
+  "name": "mirrai — AI 美學諮詢",
+  "short_name": "mirrai",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
