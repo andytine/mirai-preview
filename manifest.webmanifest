@@ -1,5 +1,6 @@
 {
-  "name": "mirrai — AI 美學諮詢",
+  "name": "mirrai｜臉部量測與外觀模擬",
+  "description": "A mirror that understands you. 一面懂你的鏡子：用一張照片了解自己的五官比例。",
   "short_name": "mirrai",
   "start_url": "./",
   "display": "standalone",
